@@ -223,3 +223,22 @@ __marimo__/
 .streamlit/secrets.toml
 # PyCharm
 .idea/
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyCharm
+.idea/
+
+# Patient data
+data/raw/
+data/processed/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
