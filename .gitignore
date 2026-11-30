@@ -223,3 +223,40 @@ __marimo__/
 .streamlit/secrets.toml
 # PyCharm
 .idea/
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyCharm
+.idea/
+
+# Patient data
+data/raw/
+data/processed/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+# Patient data and local analytical database
+data/raw/
+data/processed/
+database/*.duckdb
+database/*.duckdb.wal
+reports/etl_summary.json
+.env
+.venv/
+__pycache__/
+data/raw/
+data/processed/
+database/*.duckdb
+database/*.duckdb.wal
+reports/etl_summary.json
+.venv/
+.idea/
+.env
+__pycache__/
